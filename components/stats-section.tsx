@@ -45,7 +45,12 @@ export function StatsSection() {
       .getImpact()
       .then((data) => {
         if (Array.isArray(data.highlights) && data.highlights.length > 0) {
-          setHighlights(data.highlights)
+          setHighlights(
+            data.highlights.map((h) => ({
+              ...h,
+              labelFr: h.labelFr.replace(/jeunes capacitaires/gi, "jeunes capacités"),
+            })),
+          )
         }
       })
       .catch(() => {

@@ -5,7 +5,7 @@ export const DEFAULT_IMPACT_HIGHLIGHTS: ImpactHighlight[] = [
   {
     value: 50,
     labelFr:
-      "jeunes capacitaires en DSSR et aux fondamentaux de la gestion des risques environnementaux. Ils constituent un réseau de sensibilisation et de référencement.",
+      "jeunes capacités en DSSR et aux fondamentaux de la gestion des risques environnementaux. Ils constituent un réseau de sensibilisation et de référencement.",
     labelEn:
       "young people trained in SRHR and the fundamentals of environmental risk management. They form an awareness-raising and referral network.",
   },
