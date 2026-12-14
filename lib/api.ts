@@ -306,6 +306,12 @@ export interface Message {
   createdAt: string;
 }
 
+export interface ImpactHighlight {
+  value: number;
+  labelFr: string;
+  labelEn: string;
+}
+
 export interface ImpactStat {
   id: string;
   communities: number;
@@ -313,6 +319,7 @@ export interface ImpactStat {
   responses: number;
   initiatives: number;
   yearsOfExistence: number;
+  highlights?: ImpactHighlight[];
 }
 
 export interface DashboardStats {

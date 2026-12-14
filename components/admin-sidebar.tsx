@@ -39,7 +39,7 @@ const menuItems = [
   { icon: Handshake, labelFr: "Partenaires", href: "/admin/partners", roles: ["ADMIN", "GESTIONNAIRE"] },
   { icon: MessageSquareQuote, labelFr: "Témoignages", href: "/admin/testimonials", roles: ["ADMIN", "GESTIONNAIRE"] },
   { icon: Video, labelFr: "Vidéos", href: "/admin/videos", roles: ["ADMIN", "GESTIONNAIRE"] },
-  { icon: TrendingUp, labelFr: "Années d'engagement", href: "/admin/stats", roles: ["ADMIN", "GESTIONNAIRE"] },
+  { icon: TrendingUp, labelFr: "Chiffres d'impact", href: "/admin/stats", roles: ["ADMIN", "GESTIONNAIRE"] },
   { icon: ImageIcon, labelFr: "Médiathèque", href: "/admin/media", roles: ["ADMIN", "GESTIONNAIRE"] },
   { icon: Mail, labelFr: "Newsletter", href: "/admin/newsletter", roles: ["ADMIN", "GESTIONNAIRE"] },
   { icon: Heart, labelFr: "Dons", href: "/admin/donations", roles: ["ADMIN", "GESTIONNAIRE"] },
